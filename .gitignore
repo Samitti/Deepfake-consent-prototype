@@ -1,0 +1,23 @@
+﻿# Virtual Environment & Python Cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Private Signing Keys & Certificates (DO NOT PUSH)
+certs/
+*.pem
+*.key
+
+# Generated Prototype Outputs & Local Registry
+protected_outputs/
+attack_outputs/
+consent_registry.json
+
+# Personal / Consented Test Photos
+sample_images/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/

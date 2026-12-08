@@ -1,0 +1,9 @@
+streamlit>=1.38.0
+c2pa-python>=0.6.1
+invisible-watermark>=0.2.0
+opencv-python-headless>=4.9.0
+Pillow>=10.3.0
+numpy>=1.26.0
+scikit-image>=0.22.0
+cryptography>=42.0.0
+pandas>=2.2.0
